@@ -1,0 +1,7 @@
+{
+  "name": "Planner Farmacia (Cafayate)",
+  "description": "Sistema integral de planificación, creación y cumplimiento de contenidos para redes sociales de farmacias, con control de lenguaje y gestión de aprobación.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
